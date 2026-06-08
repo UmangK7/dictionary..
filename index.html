@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LexiconX | Live Internet Dictionary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dictionary-container">
+        <header>
+            <div class="logo">Lexicon<span>X</span></div>
+            <p>Real-time internet definition engine</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="wordInput" placeholder="Type any English word..." autocomplete="off">
+            <button id="searchBtn" onclick="lookupWord()">Search</button>
+        </div>
+
+        <div id="resultWrapper" class="result-area">
+            <div class="placeholder-text">
+                Enter a word above to fetch live definitions, phonetics, and examples directly from the web.
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
